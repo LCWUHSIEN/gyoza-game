@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "團客阿姨",
+    "intro": "跟團環島、胃口很好的阿姨",
+    "budget": 130,
+    "wants": ["招牌鍋貼", "豆漿"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "好吃！我要跟全團推薦。",
+      "hated_on_menu": "這個味道我先不要。",
+      "not_on_menu": "沒有想吃的，去下一攤。",
+      "sold_out": "賣完啦？難得來一趟耶。",
+      "too_expensive": "觀光價也太高了吧。"
+    }
+  },
+  {
+    "name": "趕車領隊",
+    "intro": "行程很趕，十分鐘要上車",
+    "budget": 120,
+    "wants": ["韭菜鍋貼", "紅茶"],
+    "hates": "酸辣湯",
+    "days": [1, 3, 5],
+    "count": 4,
+    "lines": {
+      "bought": "快狠準，剛好趕上車。",
+      "hated_on_menu": "怕湯灑在車上，先走了。",
+      "not_on_menu": "沒有韭菜的？直接上車。",
+      "sold_out": "賣完了，沒時間等了。",
+      "too_expensive": "這價格超過我的預算。"
+    }
+  },
+  {
+    "name": "親子團爸爸",
+    "intro": "帶全家搭遊覽車出遊的爸爸",
+    "budget": 140,
+    "wants": ["玉米鍋貼", "酸辣湯"],
+    "hates": "韭菜鍋貼",
+    "days": [3, 5],
+    "count": 6,
+    "lines": {
+      "bought": "孩子吃得好開心！",
+      "hated_on_menu": "韭菜味太重，孩子不愛。",
+      "not_on_menu": "沒有孩子想吃的耶。",
+      "sold_out": "賣完了，孩子要哭了。",
+      "too_expensive": "全家出遊也要省著花。"
+    }
+  }
+]
