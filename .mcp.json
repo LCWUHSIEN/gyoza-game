@@ -1,9 +1,13 @@
 {
-  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools。它讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。",
+  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools 和 memory。chrome-devtools 讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。使用前請先在 web-lab 執行 npm run dev，否則網址連不上。memory 是官方的 Memory MCP（@modelcontextprotocol/server-memory），讓 AI 把記住的事存成知識圖譜；記憶檔放在套件預設位置（npx 快取資料夾裡），清掉 npx 快取時記憶會消失。兩個伺服器的版本都固定，讓每個人用的版本一樣；要升級時改 args 裡的版本號。",
   "mcpServers": {
     "chrome-devtools": {
       "command": "npx",
-      "args": ["chrome-devtools-mcp@latest"]
+      "args": ["-y", "chrome-devtools-mcp@1.15.0"]
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@2.2.3"]
     }
   }
 }
